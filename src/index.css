@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper: #f6efe4;
+  --ink: #1e1915;
+  --card: #ffffff;
+  --line: #e4d8c8;
+  --accent: #59331d;
+  --on-accent: #ffffff;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: 'Cairo', 'Outfit', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+[dir='ltr'] body,
+[dir='ltr'] {
+  font-family: 'Outfit', 'Cairo', sans-serif;
+}
